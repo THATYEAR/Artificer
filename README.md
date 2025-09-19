@@ -1,11 +1,3 @@
----
-name: Artificer
-description: AI驱动的公开漏洞情报监控与分析平台，每日收集、分析漏洞信息并生成POC/EXP
-status: backlog
-created: 2025-09-19T06:15:03Z
----
-
-# PRD: Artificer
 
 ## Executive Summary
 
